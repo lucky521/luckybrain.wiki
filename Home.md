@@ -1,3 +1,6 @@
 Welcome to the luckybrain wiki!
 
 这里会是一个仓库，看起来像是一个wiki，像是一个笔记本，也像是一个动态的blog，也像是一本书。
+
+
+我的博客在[这](http://lucky521.github.io/blog/)
